@@ -1,18 +1,18 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&section=header&text=BABYZED%20%2F%2F%20ZAHEER&fontSize=64&fontColor=e9d5ff&color=0:070b14,45:17102e,100:8b5cf6&stroke=8b5cf6&strokeWidth=1&animation=fadeIn&fontAlignY=38&desc=Python%20%C2%B7%20Telegram%20Bots%20%C2%B7%20Web%20Apps&descSize=18&descAlignY=60&descColor=c9d1d9" alt="babyzed // Zaheer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&section=header&text=BABYZED%20%2F%2F%20ZAHEER&fontSize=64&fontColor=ffd0a6&color=0:070d18,45:0f2744,100:3b82f6&stroke=3b82f6&strokeWidth=1&animation=fadeIn&fontAlignY=38&desc=Python%20%C2%B7%20Telegram%20Bots%20%C2%B7%20Web%20Apps&descSize=18&descAlignY=60&descColor=c9d1d9" alt="babyzed // Zaheer" />
 
 <a href="https://github.com/babyzed">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=780&height=56&lines=%3E+python+bots+that+run+on+real+data;%3E+telegram+%E2%86%92+live+prices+%E2%86%92+channel+automation;%3E+node+%2B+sqlite+%E2%86%92+full+Persian+e-commerce;%3E+small+scripts%2C+real+use%2C+clean+code" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=60A5FA&center=true&vCenter=true&width=780&height=56&lines=%3E+python+bots+that+run+on+real+data;%3E+telegram+%E2%86%92+live+prices+%E2%86%92+channel+automation;%3E+node+%2B+sqlite+%E2%86%92+full+Persian+e-commerce;%3E+small+scripts%2C+real+use%2C+clean+code" alt="typing" />
 </a>
 
 <br/>
 
-<a href="https://zenoxweb.ir"><img src="https://img.shields.io/badge/ZENOX-ZENOXWEB.IR-0f0b1f?style=for-the-badge&logo=googlechrome&logoColor=a78bfa&labelColor=070b14" alt="zenoxweb" /></a>
-<a href="mailto:support@zenoxweb.ir"><img src="https://img.shields.io/badge/EMAIL-SUPPORT%40ZENOXWEB.IR-0f0b1f?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=070b14" alt="email" /></a>
-<a href="https://t.me/zenoxweb"><img src="https://img.shields.io/badge/TELEGRAM-@ZENOXWEB-0f0b1f?style=for-the-badge&logo=telegram&logoColor=a78bfa&labelColor=070b14" alt="telegram" /></a>
-<a href="https://github.com/babyzed"><img src="https://img.shields.io/badge/GITHUB-BABYZED-0f0b1f?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=070b14" alt="github" /></a>
-<img src="https://komarev.com/ghpvc/?username=babyzed&label=VISITORS&color=8b5cf6&style=for-the-badge&labelColor=070b14" alt="visitors" />
+<a href="https://zenoxweb.ir"><img src="https://img.shields.io/badge/ZENOX-ZENOXWEB.IR-0e1726?style=for-the-badge&logo=googlechrome&logoColor=60a5fa&labelColor=070d18" alt="zenoxweb" /></a>
+<a href="mailto:support@zenoxweb.ir"><img src="https://img.shields.io/badge/EMAIL-SUPPORT%40ZENOXWEB.IR-0e1726?style=for-the-badge&logo=gmail&logoColor=60a5fa&labelColor=070d18" alt="email" /></a>
+<a href="https://t.me/zenoxweb"><img src="https://img.shields.io/badge/TELEGRAM-@ZENOXWEB-0e1726?style=for-the-badge&logo=telegram&logoColor=60a5fa&labelColor=070d18" alt="telegram" /></a>
+<a href="https://github.com/babyzed"><img src="https://img.shields.io/badge/GITHUB-BABYZED-0e1726?style=for-the-badge&logo=github&logoColor=60a5fa&labelColor=070d18" alt="github" /></a>
+<img src="https://komarev.com/ghpvc/?username=babyzed&label=VISITORS&color=3b82f6&style=for-the-badge&labelColor=070d18" alt="visitors" />
 
 </div>
 
@@ -132,10 +132,10 @@ A Python bot that keeps a Telegram channel up to date by itself. Every **30 seco
 - 📅 Persian (Jalali) dates
 - ⚙️ Python 3.10+, `python-telegram-bot`, `requests`, `jdatetime`
 
-![Python](https://img.shields.io/badge/Python_3.10+-0f0b1f?style=flat-square&logo=python&logoColor=a78bfa)
-![Telegram](https://img.shields.io/badge/python--telegram--bot-0f0b1f?style=flat-square&logo=telegram&logoColor=a78bfa)
-![SQLite](https://img.shields.io/badge/SQLite-0f0b1f?style=flat-square&logo=sqlite&logoColor=a78bfa)
-![MIT](https://img.shields.io/badge/License_MIT-0f0b1f?style=flat-square&logo=opensourceinitiative&logoColor=a78bfa)
+![Python](https://img.shields.io/badge/Python_3.10+-0e1726?style=flat-square&logo=python&logoColor=60a5fa)
+![Telegram](https://img.shields.io/badge/python--telegram--bot-0e1726?style=flat-square&logo=telegram&logoColor=60a5fa)
+![SQLite](https://img.shields.io/badge/SQLite-0e1726?style=flat-square&logo=sqlite&logoColor=60a5fa)
+![MIT](https://img.shields.io/badge/License_MIT-0e1726?style=flat-square&logo=opensourceinitiative&logoColor=60a5fa)
 
 <a href="https://github.com/babyzed/zenox-bot"><b>→ github.com/babyzed/zenox-bot</b></a>
 
@@ -159,9 +159,9 @@ A complete RTL e-commerce store for pet products with a storefront, an admin pan
 - 🔐 Roles & permissions + 30-day sales dashboard
 - 🐳 Docker + Docker Compose + deploy script + E2E tests (`node tests/e2e-test.js`)
 
-![JavaScript](https://img.shields.io/badge/Vanilla_JS_SPA-0f0b1f?style=flat-square&logo=javascript&logoColor=a78bfa)
-![Node.js](https://img.shields.io/badge/Express_+_SQLite_+_JWT-0f0b1f?style=flat-square&logo=nodedotjs&logoColor=a78bfa)
-![Docker](https://img.shields.io/badge/Docker-0f0b1f?style=flat-square&logo=docker&logoColor=a78bfa)
+![JavaScript](https://img.shields.io/badge/Vanilla_JS_SPA-0e1726?style=flat-square&logo=javascript&logoColor=60a5fa)
+![Node.js](https://img.shields.io/badge/Express_+_SQLite_+_JWT-0e1726?style=flat-square&logo=nodedotjs&logoColor=60a5fa)
+![Docker](https://img.shields.io/badge/Docker-0e1726?style=flat-square&logo=docker&logoColor=60a5fa)
 
 <a href="https://github.com/babyzed/petshopweb"><b>→ github.com/babyzed/petshopweb</b></a>
 
@@ -193,7 +193,7 @@ The user enters a length, and the script builds a random password from **upperca
 - 🧩 Reads top to bottom, easy to extend
 - 📚 Built only with Python's `random` and `string`
 
-![Python](https://img.shields.io/badge/Python-0f0b1f?style=flat-square&logo=python&logoColor=a78bfa)
+![Python](https://img.shields.io/badge/Python-0e1726?style=flat-square&logo=python&logoColor=60a5fa)
 
 <a href="https://github.com/babyzed/python-password-generator"><b>→ github.com/babyzed/python-password-generator</b></a>
 
@@ -214,7 +214,7 @@ A number guessing game for the terminal, made to practice clean logic and friend
 python main.py
 ```
 
-![Python](https://img.shields.io/badge/Python-0f0b1f?style=flat-square&logo=python&logoColor=a78bfa)
+![Python](https://img.shields.io/badge/Python-0e1726?style=flat-square&logo=python&logoColor=60a5fa)
 
 <a href="https://github.com/babyzed/guess-the-number-game"><b>→ github.com/babyzed/guess-the-number-game</b></a>
 
@@ -257,12 +257,12 @@ interfaces = "Persian RTL"
 
 ## `06` &nbsp;//&nbsp; GITHUB ANALYTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=babyzed&show_icons=true&hide_border=false&bg_color=0b0f1a&border_color=2a2350&title_color=a78bfa&icon_color=f0abfc&text_color=c9d1d9&ring_color=8b5cf6&rank_icon=github" alt="stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babyzed&layout=compact&langs_count=8&hide_border=false&bg_color=0b0f1a&border_color=2a2350&title_color=a78bfa&text_color=c9d1d9" alt="top langs" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=babyzed&show_icons=true&hide_border=false&bg_color=0a1020&border_color=1f3a5f&title_color=60a5fa&icon_color=fb923c&text_color=c9d1d9&ring_color=3b82f6&rank_icon=github" alt="stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babyzed&layout=compact&langs_count=8&hide_border=false&bg_color=0a1020&border_color=1f3a5f&title_color=60a5fa&text_color=c9d1d9" alt="top langs" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=babyzed&background=0B0F1A&stroke=2A2350&ring=8B5CF6&fire=FFB86B&currStreakLabel=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&border=2A2350" alt="streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=babyzed&background=0A1020&stroke=1F3A5F&ring=3B82F6&fire=FB923C&currStreakLabel=60A5FA&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&border=1F3A5F" alt="streak" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=babyzed&bg_color=0b0f1a&color=8b5cf6&line=8b5cf6&point=ffb86b&area=true&area_color=8b5cf6&hide_border=true&radius=8" alt="activity" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=babyzed&bg_color=0a1020&color=3b82f6&line=3b82f6&point=fb923c&area=true&area_color=3b82f6&hide_border=true&radius=8" alt="activity" />
 
 </div>
 
@@ -274,12 +274,12 @@ interfaces = "Persian RTL"
 
 *Ideas, collaborations, or a problem worth automating — send a message.*
 
-<a href="mailto:support@zenoxweb.ir"><img src="https://img.shields.io/badge/EMAIL-support@zenoxweb.ir-0f0b1f?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=070b14" alt="email" /></a>
-<a href="https://t.me/zenoxweb"><img src="https://img.shields.io/badge/TELEGRAM-@zenoxweb-0f0b1f?style=for-the-badge&logo=telegram&logoColor=a78bfa&labelColor=070b14" alt="telegram" /></a>
-<a href="https://instagram.com/zenoxweb"><img src="https://img.shields.io/badge/INSTAGRAM-@zenoxweb-0f0b1f?style=for-the-badge&logo=instagram&logoColor=a78bfa&labelColor=070b14" alt="instagram" /></a>
-<a href="https://wa.me/989981149822"><img src="https://img.shields.io/badge/WHATSAPP-09981149822-0f0b1f?style=for-the-badge&logo=whatsapp&logoColor=a78bfa&labelColor=070b14" alt="whatsapp" /></a>
-<a href="https://zenoxweb.ir"><img src="https://img.shields.io/badge/WEBSITE-ZENOXWEB.IR-0f0b1f?style=for-the-badge&logo=googlechrome&logoColor=a78bfa&labelColor=070b14" alt="website" /></a>
-<a href="https://github.com/babyzed"><img src="https://img.shields.io/badge/GITHUB-Follow-0f0b1f?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=070b14" alt="github" /></a>
+<a href="mailto:support@zenoxweb.ir"><img src="https://img.shields.io/badge/EMAIL-support@zenoxweb.ir-0e1726?style=for-the-badge&logo=gmail&logoColor=60a5fa&labelColor=070d18" alt="email" /></a>
+<a href="https://t.me/zenoxweb"><img src="https://img.shields.io/badge/TELEGRAM-@zenoxweb-0e1726?style=for-the-badge&logo=telegram&logoColor=60a5fa&labelColor=070d18" alt="telegram" /></a>
+<a href="https://instagram.com/zenoxweb"><img src="https://img.shields.io/badge/INSTAGRAM-@zenoxweb-0e1726?style=for-the-badge&logo=instagram&logoColor=60a5fa&labelColor=070d18" alt="instagram" /></a>
+<a href="https://wa.me/989981149822"><img src="https://img.shields.io/badge/WHATSAPP-09981149822-0e1726?style=for-the-badge&logo=whatsapp&logoColor=60a5fa&labelColor=070d18" alt="whatsapp" /></a>
+<a href="https://zenoxweb.ir"><img src="https://img.shields.io/badge/WEBSITE-ZENOXWEB.IR-0e1726?style=for-the-badge&logo=googlechrome&logoColor=60a5fa&labelColor=070d18" alt="website" /></a>
+<a href="https://github.com/babyzed"><img src="https://img.shields.io/badge/GITHUB-Follow-0e1726?style=for-the-badge&logo=github&logoColor=60a5fa&labelColor=070d18" alt="github" /></a>
 
 <br/><br/>
 
@@ -288,7 +288,7 @@ $ echo "Thanks for reading."
 > Let's build something useful.
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,45:17102e,100:8b5cf6&height=120&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070d18,45:0f2744,100:3b82f6&height=120&section=footer" alt="footer" />
 
 <sub>Built &amp; maintained by Zaheer · ZeNOx</sub>
 
